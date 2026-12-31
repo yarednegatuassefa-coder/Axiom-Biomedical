@@ -30,3 +30,7 @@ Build reproducible biomedical research infrastructure. Keep software engineering
 - Keep Axiom independent from Palma and other ventures.
 - Local-first is the default until validated research demand and governance justify remote infrastructure.
 - Never claim a legal entity, institutional partnership, ethics approval, dataset access, scientific validation or production readiness without documentary evidence.
+
+
+## Portfolio constraint-driven operating model
+Follow the shared [Portfolio Constraint-Driven Operating Model](https://github.com/yarednegatuassefa-coder/home/blob/main/standards/constraint-driven-operating-model.md). Apply constraint-driven prioritization to reproducibility, technical feasibility, and validated research demand. Preserve Axiom's independence, local-first default, synthetic/public data boundary, and distinction between software verification and scientific validity. Before substantial work, state the outcome, evidenced constraint, exploration/exploitation mode, smallest next action, success criteria, and required approvals. Record evidence and unresolved risks in this repository's existing durable project records. This standard supplements and never overrides the safeguards above.
