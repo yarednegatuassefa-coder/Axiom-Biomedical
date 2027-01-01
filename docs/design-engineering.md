@@ -15,3 +15,9 @@ Scientific infrastructure should feel precise, reproducible and technically legi
 
 ## Evaluation
 Measure dataset-import error rate, successful reproducible reruns, provenance comprehension, time to identify a failed workflow and accessibility. Synthetic fixtures remain clearly labelled. UI polish cannot imply scientific, biological, clinical or regulatory validation.
+
+## Tool selection
+- Use **Dimensional Drawing** for component anatomy and technical UI handoff.
+- Use **Impeccable** for responsive/accessibility critique and **UI UX Pro Max** for targeted research-workbench patterns.
+- Use **affectUI** only if an AI workflow/trace/approval interface is explicitly part of the product roadmap.
+- Avoid importing large brand/UI kits into the local-first scientific workbench; preserve minimal dependencies and reproducible builds.
