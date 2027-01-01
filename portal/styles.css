@@ -16,3 +16,6 @@
 @media(max-width:900px){.site-header{padding-inline:24px}.nav{gap:18px}.section-wrap{width:min(100% - 48px,1180px)}.assurance-layout{gap:36px}}
 @media(max-width:600px){.site-header{padding-inline:20px}.hero{gap:8px}.hero-visual{max-width:100%;overflow:hidden}.node{width:78px}.section-wrap{width:calc(100% - 40px)}.capability-grid{grid-template-columns:1fr}.capability{min-height:0;padding:22px}.signal-strip{grid-template-columns:repeat(2,minmax(0,1fr))}.research-card{padding:20px}.research-bottom{overflow-wrap:anywhere}.footer-inner{align-items:flex-start}}
 @media(prefers-reduced-motion:reduce){.nav a{transition:none}.nav a:hover{transform:none}}
+
+/* Keep the orbital illustration inside its grid track at intermediate desktop widths. */
+.hero-visual{min-width:0;overflow:clip}
