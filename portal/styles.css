@@ -19,3 +19,7 @@
 
 /* Keep the orbital illustration inside its grid track at intermediate desktop widths. */
 .hero-visual{min-width:0;overflow:clip}
+
+
+/* Ensure the mobile navigation control meets the 44px touch target minimum. */
+@media(max-width:600px){.menu-toggle{min-width:44px;min-height:44px}}
